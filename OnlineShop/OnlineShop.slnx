@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Models/Models.csproj" Id="cc2928cd-cada-4fed-a054-2eb47719b838" />
+  <Project Path="OnlineShop.csproj" Id="c21b71a0-d939-458b-acc9-5b62ec81abe5" />
+</Solution>

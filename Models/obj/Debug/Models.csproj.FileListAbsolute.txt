@@ -1,0 +1,12 @@
+D:\0.Repositories\OnlineShop\Models\bin\Debug\Models.dll.config
+D:\0.Repositories\OnlineShop\Models\bin\Debug\Models.dll
+D:\0.Repositories\OnlineShop\Models\bin\Debug\Models.pdb
+D:\0.Repositories\OnlineShop\Models\bin\Debug\EntityFramework.dll
+D:\0.Repositories\OnlineShop\Models\bin\Debug\EntityFramework.SqlServer.dll
+D:\0.Repositories\OnlineShop\Models\bin\Debug\EntityFramework.xml
+D:\0.Repositories\OnlineShop\Models\bin\Debug\EntityFramework.SqlServer.xml
+D:\0.Repositories\OnlineShop\Models\obj\Debug\Models.csproj.AssemblyReference.cache
+D:\0.Repositories\OnlineShop\Models\obj\Debug\Models.csproj.CoreCompileInputs.cache
+D:\0.Repositories\OnlineShop\Models\obj\Debug\Models.csproj.Up2Date
+D:\0.Repositories\OnlineShop\Models\obj\Debug\Models.dll
+D:\0.Repositories\OnlineShop\Models\obj\Debug\Models.pdb
